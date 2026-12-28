@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "name": "林的车机软件",
+ "discoverable": false,
+ "apps": [
+  {
+   "id": "0x000000DA",
+   "name": "Android Auto+",
+   "version": "3.3.0-zh3",
+   "versionCode": 54,
+   "summary": "Android Auto+ 汉化优化版 IHU3.2",
+   "author": "cghzzz5",
+   "url": "packages/0x000000DA-3.3.0-zh3.vbf",
+   "size": 3010062,
+   "sha256": "94287588fe0528ceb7aa9cacb537117b02ddf4ac17a6666cd8707b209360e4c2",
+   "ihu": [
+    "3.2"
+   ]
+  }
+ ]
+}
