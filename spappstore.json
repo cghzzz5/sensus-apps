@@ -1,21 +1,35 @@
 {
- "format": 1,
- "name": "林的车机软件",
- "discoverable": false,
- "apps": [
-  {
-   "id": "0x000000DA",
-   "name": "Android Auto+",
-   "version": "3.3.0-zh3",
-   "versionCode": 54,
-   "summary": "Android Auto+ 汉化优化版 IHU3.2",
-   "author": "cghzzz5",
-   "url": "packages/0x000000DA-3.3.0-zh3.vbf",
-   "size": 3010062,
-   "sha256": "94287588fe0528ceb7aa9cacb537117b02ddf4ac17a6666cd8707b209360e4c2",
-   "ihu": [
-    "3.2"
-   ]
-  }
- ]
+  "format": 1,
+  "name": "林的车机软件",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000DA",
+      "name": "Android Auto+",
+      "version": "3.3.0-zh3",
+      "versionCode": 54,
+      "summary": "Android Auto+ 汉化优化版 IHU3.2",
+      "author": "cghzzz5",
+      "url": "packages/0x000000DA-3.3.0-zh3.vbf",
+      "size": 3010062,
+      "sha256": "94287588fe0528ceb7aa9cacb537117b02ddf4ac17a6666cd8707b209360e4c2",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x000000F0",
+      "name": "CarLife",
+      "version": "100007",
+      "versionCode": 100007,
+      "summary": "CarLife直连车机版 有线+无线 IHU3.2",
+      "author": "cghzzz5",
+      "url": "packages/0x000000F0-100007.vbf",
+      "size": 925900,
+      "sha256": "91c52f68c5476f9894d446f14e0dbc9a048a529608f54ad39bf687ea82947543",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
 }
