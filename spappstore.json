@@ -20,13 +20,13 @@
     {
       "id": "0x000000F0",
       "name": "CarLife",
-      "version": "100008",
-      "versionCode": 100008,
-      "summary": "CarLife直连车机版 有线+无线 全屏对齐 IHU3.2",
+      "version": "100009",
+      "versionCode": 100009,
+      "summary": "CarLife诊断版 加载修复+本地日志U盘导出 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000F0-100008.vbf",
-      "size": 925943,
-      "sha256": "abf1bac9abf74b456a0f47397484cacd157afe5cc8967b7476ec41f34b3e609b",
+      "url": "packages/0x000000F0-100009.vbf",
+      "size": 11251,
+      "sha256": "f19932d439214cfbf50b7b788341020008a61e47bc7c88f7ec16cee7db9042cc",
       "ihu": [
         "3.2"
       ]
