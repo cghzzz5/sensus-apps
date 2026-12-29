@@ -6,13 +6,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.3.0-zh3.1",
-      "versionCode": 55,
+      "version": "3.6.2-zh7",
+      "versionCode": 58,
       "summary": "Android Auto+ 汉化优化版 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.3.0-zh3.1.vbf",
-      "size": 2974159,
-      "sha256": "d17f07af214b01dca8711cf03e61970871a9c206b1be359ad401165059bad9fe",
+      "url": "packages/0x000000DA-3.6.2-zh7.vbf",
+      "size": 2714320,
+      "sha256": "ec3ca890a9db542ef8bcee22ce72ff0bfa325f7391d4498cf7bf69c3f901434d",
       "ihu": [
         "3.2"
       ]
