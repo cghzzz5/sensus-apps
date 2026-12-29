@@ -6,13 +6,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.2-zh8",
-      "versionCode": 59,
-      "summary": "Android Auto+ 汉化优化版 修复页面加载与触屏 IHU3.2",
+      "version": "3.6.2-zh9",
+      "versionCode": 60,
+      "summary": "Android Auto+ 汉化优化版 DIM卡片缩小不挡地图 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.6.2-zh8.vbf",
-      "size": 2714995,
-      "sha256": "f48105d9e5f795a05287d2fd95291853d7c2007c8b9baf1ca461d2d4845ffcd5",
+      "url": "packages/0x000000DA-3.6.2-zh9.vbf",
+      "size": 2715083,
+      "sha256": "7856d03f0178db7dbf63b6ccef99fee5a352dcbaf11857789a57caca774c1ca7",
       "ihu": [
         "3.2"
       ]
