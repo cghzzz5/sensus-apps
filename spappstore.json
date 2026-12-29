@@ -20,13 +20,13 @@
     {
       "id": "0x000000F0",
       "name": "CarLife",
-      "version": "100009",
-      "versionCode": 100009,
-      "summary": "CarLife诊断版 加载修复+本地日志U盘导出 IHU3.2",
+      "version": "100010",
+      "versionCode": 100010,
+      "summary": "CarLife Qt壳诊断版 注册握手+三页界面+日志导出 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000F0-100009.vbf",
-      "size": 11251,
-      "sha256": "f19932d439214cfbf50b7b788341020008a61e47bc7c88f7ec16cee7db9042cc",
+      "url": "packages/0x000000F0-100010.vbf",
+      "size": 30981,
+      "sha256": "7ee3dd0f73b612b45ce406764d6b7e213c7a77c0b71180b896cee531089a3f47",
       "ihu": [
         "3.2"
       ]
