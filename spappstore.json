@@ -34,15 +34,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.3.4",
-      "versionCode": 7,
-      "summary": "LXMusic车机版 入口选择/收藏/榜单/播放模式整合 自定义源+五源搜索歌单播放 IHU3.2",
+      "version": "0.3.5",
+      "versionCode": 8,
+      "summary": "LXMusic车机版 样图UI换皮 双入口/分段/居中播放/源管理2x2 标识隔离+缓存保护 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.3.4.vbf",
-      "size": 4226495,
-      "sha256": "82314d8801aa5f36da2920cd6b5be4a583b792e25209a69b6fdeb61c50543e05",
+      "url": "packages/0x000000E6-0.3.5.vbf",
+      "size": 4250357,
+      "sha256": "54180446f553a8178027b7ccf57922a197cbdd0b637393d522eb2cf0da9fee11",
       "ihu": [
         "3.2"
+      ],
+      "icon": "images/0x000000E6.png",
+      "versions": [
+        {
+          "version": "0.3.4",
+          "versionCode": 7,
+          "url": "packages/0x000000E6-0.3.4.vbf",
+          "size": 4226495,
+          "sha256": "82314d8801aa5f36da2920cd6b5be4a583b792e25209a69b6fdeb61c50543e05",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     }
   ]
