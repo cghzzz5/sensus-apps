@@ -6,15 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.2-zh10",
-      "versionCode": 61,
-      "summary": "Android Auto+ 汉化优化版 转向一行+合并媒体导航胶囊 IHU3.2",
+      "version": "3.6.2-zh11",
+      "versionCode": 62,
+      "summary": "Android Auto+ 汉化优化版 ETA独立常驻+转向胶囊380+保护策略 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.6.2-zh10.vbf",
-      "size": 3998418,
-      "sha256": "f9e5aa21e9dd726b7bf1d00dffac5ccb068df10317a82f4b731cda5161665146",
+      "url": "packages/0x000000DA-3.6.2-zh11.vbf",
+      "size": 4001141,
+      "sha256": "67e080670c84996e0f43c96fbc5540f6292ca1903e0c2c2f29f846041ed40c48",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "3.6.2-zh10",
+          "versionCode": 61,
+          "url": "packages/0x000000DA-3.6.2-zh10.vbf",
+          "size": 3998418,
+          "sha256": "f9e5aa21e9dd726b7bf1d00dffac5ccb068df10317a82f4b731cda5161665146",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
