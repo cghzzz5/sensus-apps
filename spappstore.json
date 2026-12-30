@@ -30,6 +30,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x000000E6",
+      "name": "LXMusic车机版",
+      "version": "0.3.2",
+      "versionCode": 5,
+      "summary": "LX音乐车机版 五源歌单+QuickJS自定义源在线更新 MP3/FLAC IHU3.2",
+      "author": "cghzzz5",
+      "url": "packages/0x000000E6-0.3.2.vbf",
+      "size": 3682469,
+      "sha256": "750cf4f2d0df1bf46383dba893968093b93cac6380e23a16c5d7ac674e73f895",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
