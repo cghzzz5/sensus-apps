@@ -6,13 +6,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.2-zh9",
-      "versionCode": 60,
-      "summary": "Android Auto+ 汉化优化版 DIM卡片缩小不挡地图 IHU3.2",
+      "version": "3.6.2-zh10",
+      "versionCode": 61,
+      "summary": "Android Auto+ 汉化优化版 转向一行+合并媒体导航胶囊 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.6.2-zh9.vbf",
-      "size": 2715083,
-      "sha256": "7856d03f0178db7dbf63b6ccef99fee5a352dcbaf11857789a57caca774c1ca7",
+      "url": "packages/0x000000DA-3.6.2-zh10.vbf",
+      "size": 3998418,
+      "sha256": "f9e5aa21e9dd726b7bf1d00dffac5ccb068df10317a82f4b731cda5161665146",
       "ihu": [
         "3.2"
       ]
