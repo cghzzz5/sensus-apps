@@ -34,13 +34,13 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.3.3",
-      "versionCode": 6,
-      "summary": "LXMusic车机版 自定义源+五源搜索歌单播放 半屏适配/超时与多声道修复 IHU3.2",
+      "version": "0.3.4",
+      "versionCode": 7,
+      "summary": "LXMusic车机版 入口选择/收藏/榜单/播放模式整合 自定义源+五源搜索歌单播放 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.3.3.vbf",
-      "size": 4187172,
-      "sha256": "4ec95cdd71503c876fd909945c7534a3b71bead618d26b443aaf2fe719e8d80b",
+      "url": "packages/0x000000E6-0.3.4.vbf",
+      "size": 4226495,
+      "sha256": "82314d8801aa5f36da2920cd6b5be4a583b792e25209a69b6fdeb61c50543e05",
       "ihu": [
         "3.2"
       ]
