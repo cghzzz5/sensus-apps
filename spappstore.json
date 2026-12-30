@@ -34,18 +34,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.3.6",
-      "versionCode": 9,
-      "summary": "LXMusic车机版 折中小缓存128MB 只留当前+预缓冲下两首 设置可看占用/清理 IHU3.2",
+      "version": "0.3.7",
+      "versionCode": 10,
+      "summary": "LXMusic车机版 内存头部预缓冲 不落盘 下两首头部2-5MB切歌秒出声 上限约15MB IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.3.6.vbf",
-      "size": 4252960,
-      "sha256": "062b7eb72f97f1c867c670ca133e4a11223348a3866a73f9538257b3a1252eb2",
+      "url": "packages/0x000000E6-0.3.7.vbf",
+      "size": 4255750,
+      "sha256": "cb573837572df45917781f3c60934488e649fdf325f92f9c0f33077dca03a996",
       "ihu": [
         "3.2"
       ],
       "icon": "images/0x000000E6.png",
       "versions": [
+        {
+          "version": "0.3.6",
+          "versionCode": 9,
+          "url": "packages/0x000000E6-0.3.6.vbf",
+          "size": 4252960,
+          "sha256": "062b7eb72f97f1c867c670ca133e4a11223348a3866a73f9538257b3a1252eb2",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.3.5",
           "versionCode": 8,
