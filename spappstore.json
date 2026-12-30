@@ -34,18 +34,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.3.9",
-      "versionCode": 12,
-      "summary": "LXMusic车机版 UI样图v2:平台切换右上角/落雪主页/我的列表本机/源管理左下 IHU3.2",
+      "version": "0.4.0",
+      "versionCode": 13,
+      "summary": "LX音乐车机版：拼音输入法、自动全屏、图标缩小、音质单按钮、错误中文提示、取链串行重试自动降档、预缓冲不抢播放",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.3.9.vbf",
-      "size": 4265989,
-      "sha256": "7292b800b4683de247651a9767c53eef3952490e5dea69c7914dd9acded47f38",
+      "url": "packages/0x000000E6-0.4.0.vbf",
+      "size": 4314020,
+      "sha256": "229b0ea92e73151403bbfecee63a5ee42ac8940cf84e152baa0790b68506039d",
       "ihu": [
         "3.2"
       ],
       "icon": "images/0x000000E6.png",
       "versions": [
+        {
+          "version": "0.3.9",
+          "versionCode": 12,
+          "url": "packages/0x000000E6-0.3.9.vbf",
+          "size": 4265989,
+          "sha256": "7292b800b4683de247651a9767c53eef3952490e5dea69c7914dd9acded47f38",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.3.8",
           "versionCode": 11,
