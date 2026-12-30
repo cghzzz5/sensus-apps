@@ -143,19 +143,33 @@
     {
       "id": "0x000000DB",
       "name": "CarPlay全屏中文",
-      "version": "0.6.17-zh1",
-      "versionCode": 36,
-      "summary": "CarPlay全屏中文版一期：中文+字体、仪表地图ETA+失效保护、重连诊断、默认保守、日志U盘导出 IHU3.0/3.1/3.2",
+      "version": "0.6.17-zh2",
+      "versionCode": 37,
+      "summary": "CarPlay全屏中文 zh2：DiPO重启同地址重初始化、Android Auto+运行时自动让出仪表地图、字母AB IHU3.0/3.1/3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DB-0.6.17-zh1.vbf",
-      "size": 2869100,
-      "sha256": "b5e8f712a38827b6169ab3ea193ceee7a9b81bf7b5f60dc74393c9d2e6c229d7",
+      "url": "packages/0x000000DB-0.6.17-zh2.vbf",
+      "size": 2869319,
+      "sha256": "1dd2ab7c68f3b56a383cdf2fcc63262143803311fe7c4b8ff258c673dde021c9",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
-      "icon": "images/0x000000DB.png"
+      "icon": "images/0x000000DB.png",
+      "versions": [
+        {
+          "version": "0.6.17-zh1",
+          "versionCode": 36,
+          "url": "packages/0x000000DB-0.6.17-zh1.vbf",
+          "size": 2869100,
+          "sha256": "b5e8f712a38827b6169ab3ea193ceee7a9b81bf7b5f60dc74393c9d2e6c229d7",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        }
+      ]
     }
   ]
 }
