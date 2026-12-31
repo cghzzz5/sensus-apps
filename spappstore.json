@@ -78,18 +78,28 @@
   {
    "id": "0x000000E6",
    "name": "LXMusic车机版",
-   "version": "0.4.11",
-   "versionCode": 24,
-   "summary": "LXMusic车机版 0.4.11：移除首页汽水推荐卡/切平台停止上页歌单排行榜请求（搜索播放不受影响） 字母AX 商店内安装勿U盘 IHU3.2",
+   "version": "0.4.12",
+   "versionCode": 25,
+   "summary": "LXMusic车机版 0.4.12：permit多主机治理（同主机亲和/死后端熔断/取消不翻注册/封面预缓冲不再饿死） 字母AY 商店内安装勿U盘 IHU3.2",
    "author": "cghzzz5",
-   "url": "packages/0x000000E6-0.4.11.vbf",
-   "size": 3770599,
-   "sha256": "675e222a5d34ebc2716fc8434c15b1e26890fad9c09d3c81b3ce864db3113eca",
+   "url": "packages/0x000000E6-0.4.12.vbf",
+   "size": 3771703,
+   "sha256": "0c7d123a4b159986f42fd9c91a4a5036112be3bf6fa79742c997b60636f5f680",
    "ihu": [
     "3.2"
    ],
    "icon": "images/0x000000E6.png",
    "versions": [
+    {
+     "version": "0.4.11",
+     "versionCode": 24,
+     "url": "packages/0x000000E6-0.4.11.vbf",
+     "size": 3770599,
+     "sha256": "675e222a5d34ebc2716fc8434c15b1e26890fad9c09d3c81b3ce864db3113eca",
+     "ihu": [
+      "3.2"
+     ]
+    },
     {
      "version": "0.4.10",
      "versionCode": 23,
@@ -196,16 +206,6 @@
      "url": "packages/0x000000E6-0.4.0.vbf",
      "size": 4314020,
      "sha256": "229b0ea92e73151403bbfecee63a5ee42ac8940cf84e152baa0790b68506039d",
-     "ihu": [
-      "3.2"
-     ]
-    },
-    {
-     "version": "0.3.9",
-     "versionCode": 12,
-     "url": "packages/0x000000E6-0.3.9.vbf",
-     "size": 4265989,
-     "sha256": "7292b800b4683de247651a9767c53eef3952490e5dea69c7914dd9acded47f38",
      "ihu": [
       "3.2"
      ]
