@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.2-zh13",
-      "versionCode": 64,
-      "summary": "Android Auto+ 汉化版 zh13 安全修复：无线手机证书绑定、防火墙限本程序、低内存/竞态/UAF防护、麦克风所有权门控 IHU3.2",
+      "version": "3.6.2-zh14",
+      "versionCode": 65,
+      "summary": "Android Auto+ 汉化版 zh14：日志只保留24小时（本地/共享/U盘导出三处启动/每小时/导出前清理，单次运行满24小时截断重开），其余同zh13 字母ZZ 商店内安装勿U盘 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.6.2-zh13.vbf",
-      "size": 4011358,
-      "sha256": "caaa58a38adf28ef6a7b8246761cbdfffd983f7d448226daab2828e8d44d2049",
+      "url": "packages/0x000000DA-3.6.2-zh14.vbf",
+      "size": 4013034,
+      "sha256": "2c7ec5255ad73b59f7db704029eada3595ae8c9213bd2a0ec82aefeb73636ef2",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.6.2-zh13",
+          "versionCode": 64,
+          "url": "packages/0x000000DA-3.6.2-zh13.vbf",
+          "size": 4011358,
+          "sha256": "caaa58a38adf28ef6a7b8246761cbdfffd983f7d448226daab2828e8d44d2049",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.6.2-zh12",
           "versionCode": 63,
