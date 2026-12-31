@@ -42,15 +42,27 @@
     {
       "id": "0x000000F0",
       "name": "CarLife",
-      "version": "100010",
-      "versionCode": 100010,
-      "summary": "CarLife Qt壳诊断版 注册握手+三页界面+日志导出 IHU3.2",
+      "version": "100011",
+      "versionCode": 100011,
+      "summary": "CarLife Qt壳诊断版 100011：日志只保留24小时+256KB双上限（启动/运行中修剪、导出只含24小时内）、三页界面不变、字母DL 商店内安装勿U盘 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000F0-100010.vbf",
-      "size": 30981,
-      "sha256": "7ee3dd0f73b612b45ce406764d6b7e213c7a77c0b71180b896cee531089a3f47",
+      "url": "packages/0x000000F0-100011.vbf",
+      "size": 33050,
+      "sha256": "b16bbd6a233904918dcb6944b84d6421f897b0826565c031db12ee92d2a06596",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "100010",
+          "versionCode": 100010,
+          "url": "packages/0x000000F0-100010.vbf",
+          "size": 30981,
+          "sha256": "7ee3dd0f73b612b45ce406764d6b7e213c7a77c0b71180b896cee531089a3f47",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
