@@ -78,18 +78,28 @@
   {
    "id": "0x000000E6",
    "name": "LXMusic车机版",
-   "version": "0.4.8",
-   "versionCode": 21,
-   "summary": "LXMusic车机版 0.4.8：汽水音乐替代咪咕（推荐三模式/45场景/歌单详情/热歌新歌欧美榜，LX源匹配播放），封面缓存扩到3MiB 字母AU 商店内安装勿U盘 IHU3.2",
+   "version": "0.4.9",
+   "versionCode": 22,
+   "summary": "LXMusic车机版 0.4.9：修permit自锁（api/browse/live许可预算≥12秒等冷却、封面让行取消排队+quiet3.5秒、汽水串行、只读POST退避重试、DNS保底），保持fail-closed 字母AV 商店内安装勿U盘 IHU3.2",
    "author": "cghzzz5",
-   "url": "packages/0x000000E6-0.4.8.vbf",
-   "size": 3764371,
-   "sha256": "24c7d0bdbf0e606a7c68204db672cc11156a5ecf09cbea4521db27efafd02a01",
+   "url": "packages/0x000000E6-0.4.9.vbf",
+   "size": 3766339,
+   "sha256": "677cdcad56aee47eb1f519a0a9e2662256b3ce9985ae215839d3754aa4c83163",
    "ihu": [
     "3.2"
    ],
    "icon": "images/0x000000E6.png",
    "versions": [
+    {
+     "version": "0.4.8",
+     "versionCode": 21,
+     "url": "packages/0x000000E6-0.4.8.vbf",
+     "size": 3764371,
+     "sha256": "24c7d0bdbf0e606a7c68204db672cc11156a5ecf09cbea4521db27efafd02a01",
+     "ihu": [
+      "3.2"
+     ]
+    },
     {
      "version": "0.4.7",
      "versionCode": 20,
@@ -196,36 +206,6 @@
      "url": "packages/0x000000E6-0.3.7.vbf",
      "size": 4255750,
      "sha256": "cb573837572df45917781f3c60934488e649fdf325f92f9c0f33077dca03a996",
-     "ihu": [
-      "3.2"
-     ]
-    },
-    {
-     "version": "0.3.6",
-     "versionCode": 9,
-     "url": "packages/0x000000E6-0.3.6.vbf",
-     "size": 4252960,
-     "sha256": "062b7eb72f97f1c867c670ca133e4a11223348a3866a73f9538257b3a1252eb2",
-     "ihu": [
-      "3.2"
-     ]
-    },
-    {
-     "version": "0.3.5",
-     "versionCode": 8,
-     "url": "packages/0x000000E6-0.3.5.vbf",
-     "size": 4250357,
-     "sha256": "54180446f553a8178027b7ccf57922a197cbdd0b637393d522eb2cf0da9fee11",
-     "ihu": [
-      "3.2"
-     ]
-    },
-    {
-     "version": "0.3.4",
-     "versionCode": 7,
-     "url": "packages/0x000000E6-0.3.4.vbf",
-     "size": 4226495,
-     "sha256": "82314d8801aa5f36da2920cd6b5be4a583b792e25209a69b6fdeb61c50543e05",
      "ihu": [
       "3.2"
      ]
