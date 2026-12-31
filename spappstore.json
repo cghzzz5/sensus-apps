@@ -56,18 +56,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.4.1",
-      "versionCode": 14,
-      "summary": "LX音乐车机版：审计高优先级稳定性修复 connect gate乱序取消死锁/0ms定时器饿死/Plex与封面入gate/内存上限判空",
+      "version": "0.4.2",
+      "versionCode": 15,
+      "summary": "LX音乐车机版：permit限流治理 封面最低优先级+缓存/取链抢占预缓冲让行/注册退避冷却/日志限频 字母AO",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.4.1.vbf",
-      "size": 4316880,
-      "sha256": "c12fe5368114793ce162be89d5049d278a6d738f6abc1bef01765cae7e34f521",
+      "url": "packages/0x000000E6-0.4.2.vbf",
+      "size": 4320224,
+      "sha256": "d5cee9921dcb7d2f06b32b1a30d168a111390887ad98a1a464b0edd144746f49",
       "ihu": [
         "3.2"
       ],
       "icon": "images/0x000000E6.png",
       "versions": [
+        {
+          "version": "0.4.1",
+          "versionCode": 14,
+          "url": "packages/0x000000E6-0.4.1.vbf",
+          "size": 4316880,
+          "sha256": "c12fe5368114793ce162be89d5049d278a6d738f6abc1bef01765cae7e34f521",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.0",
           "versionCode": 13,
