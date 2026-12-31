@@ -78,18 +78,28 @@
   {
    "id": "0x000000E6",
    "name": "LXMusic车机版",
-   "version": "0.4.9",
-   "versionCode": 22,
-   "summary": "LXMusic车机版 0.4.9：修permit自锁（api/browse/live许可预算≥12秒等冷却、封面让行取消排队+quiet3.5秒、汽水串行、只读POST退避重试、DNS保底），保持fail-closed 字母AV 商店内安装勿U盘 IHU3.2",
+   "version": "0.4.10",
+   "versionCode": 23,
+   "summary": "LXMusic车机版 0.4.10：permit治理重做/当前歌优先/封面降级/汽水缓存/歌单榜单搜索重修 字母AW 商店内安装勿U盘 IHU3.2",
    "author": "cghzzz5",
-   "url": "packages/0x000000E6-0.4.9.vbf",
-   "size": 3766339,
-   "sha256": "677cdcad56aee47eb1f519a0a9e2662256b3ce9985ae215839d3754aa4c83163",
+   "url": "packages/0x000000E6-0.4.10.vbf",
+   "size": 3768775,
+   "sha256": "f37759ea481ae99a2d45ac4a8e4b65388f62509313a30c23a5fb396ac808ddd6",
    "ihu": [
     "3.2"
    ],
    "icon": "images/0x000000E6.png",
    "versions": [
+    {
+     "version": "0.4.9",
+     "versionCode": 22,
+     "url": "packages/0x000000E6-0.4.9.vbf",
+     "size": 3766339,
+     "sha256": "677cdcad56aee47eb1f519a0a9e2662256b3ce9985ae215839d3754aa4c83163",
+     "ihu": [
+      "3.2"
+     ]
+    },
     {
      "version": "0.4.8",
      "versionCode": 21,
@@ -196,16 +206,6 @@
      "url": "packages/0x000000E6-0.3.8.vbf",
      "size": 4258201,
      "sha256": "1d8ab27cfc2cac57df7c63ba3ee64f1527f64ee3c8f06117cc7dc854cfe38fe9",
-     "ihu": [
-      "3.2"
-     ]
-    },
-    {
-     "version": "0.3.7",
-     "versionCode": 10,
-     "url": "packages/0x000000E6-0.3.7.vbf",
-     "size": 4255750,
-     "sha256": "cb573837572df45917781f3c60934488e649fdf325f92f9c0f33077dca03a996",
      "ihu": [
       "3.2"
      ]
