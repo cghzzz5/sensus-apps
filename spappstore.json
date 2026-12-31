@@ -78,18 +78,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.4.5",
-      "versionCode": 18,
-      "summary": "LX音乐车机版：10段EQ+请求防竞态+汽水三模式推荐LX源匹配播放 字母AR 商店内安装勿U盘",
+      "version": "0.4.6",
+      "versionCode": 19,
+      "summary": "LX音乐车机版：切除Plex只保留LX音乐/EQ/汽水三模式推荐 字母AS 商店内安装勿U盘",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.4.5.vbf",
-      "size": 4345326,
-      "sha256": "c748a5368add86914a88c9ea2774c6fd039182b3f1cf64e3e28e086961241f03",
+      "url": "packages/0x000000E6-0.4.6.vbf",
+      "size": 3778296,
+      "sha256": "825e064921823e8acdd987a2ecdd04f3bf56b7d7a3165dd0898629b6d36e8f93",
       "ihu": [
         "3.2"
       ],
       "icon": "images/0x000000E6.png",
       "versions": [
+        {
+          "version": "0.4.5",
+          "versionCode": 18,
+          "url": "packages/0x000000E6-0.4.5.vbf",
+          "size": 4345326,
+          "sha256": "c748a5368add86914a88c9ea2774c6fd039182b3f1cf64e3e28e086961241f03",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.4",
           "versionCode": 17,
