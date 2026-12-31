@@ -1,259 +1,269 @@
 {
-  "format": 1,
-  "name": "林的车机软件",
-  "discoverable": false,
-  "apps": [
+ "format": 1,
+ "name": "林的车机软件",
+ "discoverable": false,
+ "apps": [
+  {
+   "id": "0x000000DA",
+   "name": "Android Auto+",
+   "version": "3.6.2-zh14",
+   "versionCode": 65,
+   "summary": "Android Auto+ 汉化版 zh14：日志只保留24小时（本地/共享/U盘导出三处启动/每小时/导出前清理，单次运行满24小时截断重开），其余同zh13 字母ZZ 商店内安装勿U盘 IHU3.2",
+   "author": "cghzzz5",
+   "url": "packages/0x000000DA-3.6.2-zh14.vbf",
+   "size": 4013034,
+   "sha256": "2c7ec5255ad73b59f7db704029eada3595ae8c9213bd2a0ec82aefeb73636ef2",
+   "ihu": [
+    "3.2"
+   ],
+   "versions": [
     {
-      "id": "0x000000DA",
-      "name": "Android Auto+",
-      "version": "3.6.2-zh14",
-      "versionCode": 65,
-      "summary": "Android Auto+ 汉化版 zh14：日志只保留24小时（本地/共享/U盘导出三处启动/每小时/导出前清理，单次运行满24小时截断重开），其余同zh13 字母ZZ 商店内安装勿U盘 IHU3.2",
-      "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.6.2-zh14.vbf",
-      "size": 4013034,
-      "sha256": "2c7ec5255ad73b59f7db704029eada3595ae8c9213bd2a0ec82aefeb73636ef2",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "3.6.2-zh13",
-          "versionCode": 64,
-          "url": "packages/0x000000DA-3.6.2-zh13.vbf",
-          "size": 4011358,
-          "sha256": "caaa58a38adf28ef6a7b8246761cbdfffd983f7d448226daab2828e8d44d2049",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.6.2-zh12",
-          "versionCode": 63,
-          "url": "packages/0x000000DA-3.6.2-zh12.vbf",
-          "size": 4001502,
-          "sha256": "0c00f9b76b60960df7436a9a2a7dc5430326b99b9357e5716b825c187d86eb92",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.6.2-zh11",
-          "versionCode": 62,
-          "url": "packages/0x000000DA-3.6.2-zh11.vbf",
-          "size": 4001141,
-          "sha256": "67e080670c84996e0f43c96fbc5540f6292ca1903e0c2c2f29f846041ed40c48",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
+     "version": "3.6.2-zh13",
+     "versionCode": 64,
+     "url": "packages/0x000000DA-3.6.2-zh13.vbf",
+     "size": 4011358,
+     "sha256": "caaa58a38adf28ef6a7b8246761cbdfffd983f7d448226daab2828e8d44d2049",
+     "ihu": [
+      "3.2"
+     ]
     },
     {
-      "id": "0x000000F0",
-      "name": "CarLife",
-      "version": "100011",
-      "versionCode": 100011,
-      "summary": "CarLife Qt壳诊断版 100011：日志只保留24小时+256KB双上限（启动/运行中修剪、导出只含24小时内）、三页界面不变、字母DL 商店内安装勿U盘 IHU3.2",
-      "author": "cghzzz5",
-      "url": "packages/0x000000F0-100011.vbf",
-      "size": 33050,
-      "sha256": "b16bbd6a233904918dcb6944b84d6421f897b0826565c031db12ee92d2a06596",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "100010",
-          "versionCode": 100010,
-          "url": "packages/0x000000F0-100010.vbf",
-          "size": 30981,
-          "sha256": "7ee3dd0f73b612b45ce406764d6b7e213c7a77c0b71180b896cee531089a3f47",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
+     "version": "3.6.2-zh12",
+     "versionCode": 63,
+     "url": "packages/0x000000DA-3.6.2-zh12.vbf",
+     "size": 4001502,
+     "sha256": "0c00f9b76b60960df7436a9a2a7dc5430326b99b9357e5716b825c187d86eb92",
+     "ihu": [
+      "3.2"
+     ]
     },
     {
-      "id": "0x000000E6",
-      "name": "LXMusic车机版",
-      "version": "0.4.6",
-      "versionCode": 19,
-      "summary": "LX音乐车机版：切除Plex只保留LX音乐/EQ/汽水三模式推荐 字母AS 商店内安装勿U盘",
-      "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.4.6.vbf",
-      "size": 3778296,
-      "sha256": "825e064921823e8acdd987a2ecdd04f3bf56b7d7a3165dd0898629b6d36e8f93",
-      "ihu": [
-        "3.2"
-      ],
-      "icon": "images/0x000000E6.png",
-      "versions": [
-        {
-          "version": "0.4.5",
-          "versionCode": 18,
-          "url": "packages/0x000000E6-0.4.5.vbf",
-          "size": 4345326,
-          "sha256": "c748a5368add86914a88c9ea2774c6fd039182b3f1cf64e3e28e086961241f03",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.4",
-          "versionCode": 17,
-          "url": "packages/0x000000E6-0.4.4.vbf",
-          "size": 4323750,
-          "sha256": "14d94554d2b76d56916d7d90506dae082023d9faf96a6470f2e40fc8d183a33d",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.3",
-          "versionCode": 16,
-          "url": "packages/0x000000E6-0.4.3.vbf",
-          "size": 4322034,
-          "sha256": "c09f0d5b245bcc54e933364fd211e8a9d297a50019f1f409181d83fd63a8ab98",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.2",
-          "versionCode": 15,
-          "url": "packages/0x000000E6-0.4.2.vbf",
-          "size": 4320224,
-          "sha256": "d5cee9921dcb7d2f06b32b1a30d168a111390887ad98a1a464b0edd144746f49",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.1",
-          "versionCode": 14,
-          "url": "packages/0x000000E6-0.4.1.vbf",
-          "size": 4316880,
-          "sha256": "c12fe5368114793ce162be89d5049d278a6d738f6abc1bef01765cae7e34f521",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.0",
-          "versionCode": 13,
-          "url": "packages/0x000000E6-0.4.0.vbf",
-          "size": 4314020,
-          "sha256": "229b0ea92e73151403bbfecee63a5ee42ac8940cf84e152baa0790b68506039d",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.3.9",
-          "versionCode": 12,
-          "url": "packages/0x000000E6-0.3.9.vbf",
-          "size": 4265989,
-          "sha256": "7292b800b4683de247651a9767c53eef3952490e5dea69c7914dd9acded47f38",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.3.8",
-          "versionCode": 11,
-          "url": "packages/0x000000E6-0.3.8.vbf",
-          "size": 4258201,
-          "sha256": "1d8ab27cfc2cac57df7c63ba3ee64f1527f64ee3c8f06117cc7dc854cfe38fe9",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.3.7",
-          "versionCode": 10,
-          "url": "packages/0x000000E6-0.3.7.vbf",
-          "size": 4255750,
-          "sha256": "cb573837572df45917781f3c60934488e649fdf325f92f9c0f33077dca03a996",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.3.6",
-          "versionCode": 9,
-          "url": "packages/0x000000E6-0.3.6.vbf",
-          "size": 4252960,
-          "sha256": "062b7eb72f97f1c867c670ca133e4a11223348a3866a73f9538257b3a1252eb2",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.3.5",
-          "versionCode": 8,
-          "url": "packages/0x000000E6-0.3.5.vbf",
-          "size": 4250357,
-          "sha256": "54180446f553a8178027b7ccf57922a197cbdd0b637393d522eb2cf0da9fee11",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.3.4",
-          "versionCode": 7,
-          "url": "packages/0x000000E6-0.3.4.vbf",
-          "size": 4226495,
-          "sha256": "82314d8801aa5f36da2920cd6b5be4a583b792e25209a69b6fdeb61c50543e05",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0x000000DB",
-      "name": "CarPlay全屏中文",
-      "version": "0.6.17-zh3",
-      "versionCode": 38,
-      "summary": "CarPlay全屏中文 zh3：设置导出日志到U盘按钮（扫UH自动建CarPlay-logs、界面反馈）、日志不超24小时自动截断清理、字母AC IHU3.0/3.1/3.2",
-      "author": "cghzzz5",
-      "url": "packages/0x000000DB-0.6.17-zh3.vbf",
-      "size": 2871750,
-      "sha256": "3374a846c54a709b530fb5a9f9e31bcde152c1a5526650b12063ed292823eff6",
-      "ihu": [
-        "3.0",
-        "3.1",
-        "3.2"
-      ],
-      "icon": "images/0x000000DB.png",
-      "versions": [
-        {
-          "version": "0.6.17-zh2",
-          "versionCode": 37,
-          "url": "packages/0x000000DB-0.6.17-zh2.vbf",
-          "size": 2869319,
-          "sha256": "1dd2ab7c68f3b56a383cdf2fcc63262143803311fe7c4b8ff258c673dde021c9",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.6.17-zh1",
-          "versionCode": 36,
-          "url": "packages/0x000000DB-0.6.17-zh1.vbf",
-          "size": 2869100,
-          "sha256": "b5e8f712a38827b6169ab3ea193ceee7a9b81bf7b5f60dc74393c9d2e6c229d7",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        }
-      ]
+     "version": "3.6.2-zh11",
+     "versionCode": 62,
+     "url": "packages/0x000000DA-3.6.2-zh11.vbf",
+     "size": 4001141,
+     "sha256": "67e080670c84996e0f43c96fbc5540f6292ca1903e0c2c2f29f846041ed40c48",
+     "ihu": [
+      "3.2"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "0x000000F0",
+   "name": "CarLife",
+   "version": "100011",
+   "versionCode": 100011,
+   "summary": "CarLife Qt壳诊断版 100011：日志只保留24小时+256KB双上限（启动/运行中修剪、导出只含24小时内）、三页界面不变、字母DL 商店内安装勿U盘 IHU3.2",
+   "author": "cghzzz5",
+   "url": "packages/0x000000F0-100011.vbf",
+   "size": 33050,
+   "sha256": "b16bbd6a233904918dcb6944b84d6421f897b0826565c031db12ee92d2a06596",
+   "ihu": [
+    "3.2"
+   ],
+   "versions": [
+    {
+     "version": "100010",
+     "versionCode": 100010,
+     "url": "packages/0x000000F0-100010.vbf",
+     "size": 30981,
+     "sha256": "7ee3dd0f73b612b45ce406764d6b7e213c7a77c0b71180b896cee531089a3f47",
+     "ihu": [
+      "3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0x000000E6",
+   "name": "LXMusic车机版",
+   "version": "0.4.7",
+   "versionCode": 20,
+   "summary": "LX音乐车机版：0.4.6审计全部修复优化 字母AT 商店内安装勿U盘",
+   "author": "cghzzz5",
+   "url": "packages/0x000000E6-0.4.7.vbf",
+   "size": 3756757,
+   "sha256": "f531534f952be3d0e8e7afc59a6e019f407ddf1f2a5e5bcb6337b0fd9141b3da",
+   "ihu": [
+    "3.2"
+   ],
+   "icon": "images/0x000000E6.png",
+   "versions": [
+    {
+     "version": "0.4.6",
+     "versionCode": 19,
+     "url": "packages/0x000000E6-0.4.6.vbf",
+     "size": 3778296,
+     "sha256": "825e064921823e8acdd987a2ecdd04f3bf56b7d7a3165dd0898629b6d36e8f93",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.4.5",
+     "versionCode": 18,
+     "url": "packages/0x000000E6-0.4.5.vbf",
+     "size": 4345326,
+     "sha256": "c748a5368add86914a88c9ea2774c6fd039182b3f1cf64e3e28e086961241f03",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.4.4",
+     "versionCode": 17,
+     "url": "packages/0x000000E6-0.4.4.vbf",
+     "size": 4323750,
+     "sha256": "14d94554d2b76d56916d7d90506dae082023d9faf96a6470f2e40fc8d183a33d",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.4.3",
+     "versionCode": 16,
+     "url": "packages/0x000000E6-0.4.3.vbf",
+     "size": 4322034,
+     "sha256": "c09f0d5b245bcc54e933364fd211e8a9d297a50019f1f409181d83fd63a8ab98",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.4.2",
+     "versionCode": 15,
+     "url": "packages/0x000000E6-0.4.2.vbf",
+     "size": 4320224,
+     "sha256": "d5cee9921dcb7d2f06b32b1a30d168a111390887ad98a1a464b0edd144746f49",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.4.1",
+     "versionCode": 14,
+     "url": "packages/0x000000E6-0.4.1.vbf",
+     "size": 4316880,
+     "sha256": "c12fe5368114793ce162be89d5049d278a6d738f6abc1bef01765cae7e34f521",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "versionCode": 13,
+     "url": "packages/0x000000E6-0.4.0.vbf",
+     "size": 4314020,
+     "sha256": "229b0ea92e73151403bbfecee63a5ee42ac8940cf84e152baa0790b68506039d",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.3.9",
+     "versionCode": 12,
+     "url": "packages/0x000000E6-0.3.9.vbf",
+     "size": 4265989,
+     "sha256": "7292b800b4683de247651a9767c53eef3952490e5dea69c7914dd9acded47f38",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.3.8",
+     "versionCode": 11,
+     "url": "packages/0x000000E6-0.3.8.vbf",
+     "size": 4258201,
+     "sha256": "1d8ab27cfc2cac57df7c63ba3ee64f1527f64ee3c8f06117cc7dc854cfe38fe9",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.3.7",
+     "versionCode": 10,
+     "url": "packages/0x000000E6-0.3.7.vbf",
+     "size": 4255750,
+     "sha256": "cb573837572df45917781f3c60934488e649fdf325f92f9c0f33077dca03a996",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.3.6",
+     "versionCode": 9,
+     "url": "packages/0x000000E6-0.3.6.vbf",
+     "size": 4252960,
+     "sha256": "062b7eb72f97f1c867c670ca133e4a11223348a3866a73f9538257b3a1252eb2",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.3.5",
+     "versionCode": 8,
+     "url": "packages/0x000000E6-0.3.5.vbf",
+     "size": 4250357,
+     "sha256": "54180446f553a8178027b7ccf57922a197cbdd0b637393d522eb2cf0da9fee11",
+     "ihu": [
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.3.4",
+     "versionCode": 7,
+     "url": "packages/0x000000E6-0.3.4.vbf",
+     "size": 4226495,
+     "sha256": "82314d8801aa5f36da2920cd6b5be4a583b792e25209a69b6fdeb61c50543e05",
+     "ihu": [
+      "3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0x000000DB",
+   "name": "CarPlay全屏中文",
+   "version": "0.6.17-zh3",
+   "versionCode": 38,
+   "summary": "CarPlay全屏中文 zh3：设置导出日志到U盘按钮（扫UH自动建CarPlay-logs、界面反馈）、日志不超24小时自动截断清理、字母AC IHU3.0/3.1/3.2",
+   "author": "cghzzz5",
+   "url": "packages/0x000000DB-0.6.17-zh3.vbf",
+   "size": 2871750,
+   "sha256": "3374a846c54a709b530fb5a9f9e31bcde152c1a5526650b12063ed292823eff6",
+   "ihu": [
+    "3.0",
+    "3.1",
+    "3.2"
+   ],
+   "icon": "images/0x000000DB.png",
+   "versions": [
+    {
+     "version": "0.6.17-zh2",
+     "versionCode": 37,
+     "url": "packages/0x000000DB-0.6.17-zh2.vbf",
+     "size": 2869319,
+     "sha256": "1dd2ab7c68f3b56a383cdf2fcc63262143803311fe7c4b8ff258c673dde021c9",
+     "ihu": [
+      "3.0",
+      "3.1",
+      "3.2"
+     ]
+    },
+    {
+     "version": "0.6.17-zh1",
+     "versionCode": 36,
+     "url": "packages/0x000000DB-0.6.17-zh1.vbf",
+     "size": 2869100,
+     "sha256": "b5e8f712a38827b6169ab3ea193ceee7a9b81bf7b5f60dc74393c9d2e6c229d7",
+     "ihu": [
+      "3.0",
+      "3.1",
+      "3.2"
+     ]
+    }
+   ]
+  }
+ ]
 }
