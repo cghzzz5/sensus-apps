@@ -78,18 +78,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.4.4",
-      "versionCode": 17,
-      "summary": "LX音乐车机版：后台降频2Hz+切走清预缓冲封面归还permit回来重取 字母AQ 商店内安装勿U盘",
+      "version": "0.4.5",
+      "versionCode": 18,
+      "summary": "LX音乐车机版：10段EQ+请求防竞态+汽水三模式推荐LX源匹配播放 字母AR 商店内安装勿U盘",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.4.4.vbf",
-      "size": 4323750,
-      "sha256": "14d94554d2b76d56916d7d90506dae082023d9faf96a6470f2e40fc8d183a33d",
+      "url": "packages/0x000000E6-0.4.5.vbf",
+      "size": 4345326,
+      "sha256": "c748a5368add86914a88c9ea2774c6fd039182b3f1cf64e3e28e086961241f03",
       "ihu": [
         "3.2"
       ],
       "icon": "images/0x000000E6.png",
       "versions": [
+        {
+          "version": "0.4.4",
+          "versionCode": 17,
+          "url": "packages/0x000000E6-0.4.4.vbf",
+          "size": 4323750,
+          "sha256": "14d94554d2b76d56916d7d90506dae082023d9faf96a6470f2e40fc8d183a33d",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.3",
           "versionCode": 16,
