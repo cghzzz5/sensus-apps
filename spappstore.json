@@ -6,17 +6,27 @@
   {
    "id": "0x000000DA",
    "name": "Android Auto+",
-   "version": "3.6.2-zh14",
-   "versionCode": 65,
-   "summary": "Android Auto+ 汉化版 zh14：日志只保留24小时（本地/共享/U盘导出三处启动/每小时/导出前清理，单次运行满24小时截断重开），其余同zh13 字母ZZ 商店内安装勿U盘 IHU3.2",
+   "version": "3.6.2-zh15",
+   "versionCode": 66,
+   "summary": "Android Auto+ 汉化版 zh15：转向卡下移20px、ETA卡上移30px音乐条同步上移、新增车道卡隐藏开关(设置-仪表盘,默认开持久化)、修12km显示120km距离单位bug(P1十分之一公里未除10) 字母ZZ 商店内安装勿U盘 IHU3.2",
    "author": "cghzzz5",
-   "url": "packages/0x000000DA-3.6.2-zh14.vbf",
-   "size": 4013034,
-   "sha256": "2c7ec5255ad73b59f7db704029eada3595ae8c9213bd2a0ec82aefeb73636ef2",
+   "url": "packages/0x000000DA-3.6.2-zh15.vbf",
+   "size": 4013476,
+   "sha256": "691a75969e1e9660801c8d87c4dd07506200744b0b99cfeb1e1fc9496ff877be",
    "ihu": [
     "3.2"
    ],
    "versions": [
+    {
+     "version": "3.6.2-zh14",
+     "versionCode": 65,
+     "url": "packages/0x000000DA-3.6.2-zh14.vbf",
+     "size": 4013034,
+     "sha256": "2c7ec5255ad73b59f7db704029eada3595ae8c9213bd2a0ec82aefeb73636ef2",
+     "ihu": [
+      "3.2"
+     ]
+    },
     {
      "version": "3.6.2-zh13",
      "versionCode": 64,
@@ -33,16 +43,6 @@
      "url": "packages/0x000000DA-3.6.2-zh12.vbf",
      "size": 4001502,
      "sha256": "0c00f9b76b60960df7436a9a2a7dc5430326b99b9357e5716b825c187d86eb92",
-     "ihu": [
-      "3.2"
-     ]
-    },
-    {
-     "version": "3.6.2-zh11",
-     "versionCode": 62,
-     "url": "packages/0x000000DA-3.6.2-zh11.vbf",
-     "size": 4001141,
-     "sha256": "67e080670c84996e0f43c96fbc5540f6292ca1903e0c2c2f29f846041ed40c48",
      "ihu": [
       "3.2"
      ]
