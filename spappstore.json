@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.2-zh18",
-      "versionCode": 69,
-      "summary": "Android Auto+ 汉化版 zh18：主屏媒体合成二期（新开关主屏媒体默认关，导航+投屏全屏有曲目时主屏显大封面歌名歌手专辑进度与切歌、导航摘要，手机画面收起但保持投屏、仪表三卡分流不变；无媒体/导航结束/断连/关开关/切回地图自动恢复） 字母ZZ 商店内安装勿U盘 IHU3.2",
+      "version": "3.6.2-zh19",
+      "versionCode": 70,
+      "summary": "Android Auto+ 汉化版 zh19：吸收AA储备（转向提示车机/导航应用/关闭三选、麦克风不启动降噪+被拿走500ms重开、GPS定位来源手机/车机、仪表地图缩放60%-170%）字母ZZ 商店内安装勿U盘 IHU3.2",
       "author": "cghzzz5",
-      "url": "packages/0x000000DA-3.6.2-zh18.vbf",
-      "size": 4018134,
-      "sha256": "db4a2af4ed0465be2c31475a2c56332ce21d8f7a606c41ec72e033a676d6875d",
+      "url": "packages/0x000000DA-3.6.2-zh19.vbf",
+      "size": 4018305,
+      "sha256": "bf1fa96b19572549b191dca551c46b37928e5fbe1c78a5728679e2bf14f10221",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.6.2-zh18",
+          "versionCode": 69,
+          "url": "packages/0x000000DA-3.6.2-zh18.vbf",
+          "size": 4018134,
+          "sha256": "db4a2af4ed0465be2c31475a2c56332ce21d8f7a606c41ec72e033a676d6875d",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.6.2-zh17",
           "versionCode": 68,
@@ -53,16 +63,6 @@
           "url": "packages/0x000000DA-3.6.2-zh14.vbf",
           "size": 4013034,
           "sha256": "2c7ec5255ad73b59f7db704029eada3595ae8c9213bd2a0ec82aefeb73636ef2",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.6.2-zh13",
-          "versionCode": 64,
-          "url": "packages/0x000000DA-3.6.2-zh13.vbf",
-          "size": 4011358,
-          "sha256": "caaa58a38adf28ef6a7b8246761cbdfffd983f7d448226daab2828e8d44d2049",
           "ihu": [
             "3.2"
           ]
