@@ -6,17 +6,27 @@
   {
    "id": "0x000000DA",
    "name": "Android Auto+",
-   "version": "3.6.2-zh16",
-   "versionCode": 67,
-   "summary": "Android Auto+ 汉化版 zh16：吸收外部审查补丁（协议长度/控制队列失败关闭、util边界、设置快照与临时文件替换保存、配置帧日志）并修正补丁回归（memset恢复/保存持锁/快照空防护） 字母ZZ 商店内安装勿U盘 IHU3.2",
+   "version": "3.6.2-zh17",
+   "versionCode": 68,
+   "summary": "Android Auto+ 汉化版 zh17：修仪表公里数字 ld.ld 异常（shown_value 改 %d、fmt_v 补 l/ll 长度修饰）、配合 CarLife 画面分流一期（CLUSTER 地图流三卡叠加核对样图、新增仪表叠加开关默认开） 字母ZZ 商店内安装勿U盘 IHU3.2",
    "author": "cghzzz5",
-   "url": "packages/0x000000DA-3.6.2-zh16.vbf",
-   "size": 4014159,
-   "sha256": "4043f8b519a1c58c13cf0714466489b98952a990333fc5ac1dd78ce4ac85a39d",
+   "url": "packages/0x000000DA-3.6.2-zh17.vbf",
+   "size": 4014278,
+   "sha256": "5d123ce8145a11101f927cd9a196bb97df7d350a8113565320a74c450d1bd0df",
    "ihu": [
     "3.2"
    ],
    "versions": [
+    {
+     "version": "3.6.2-zh16",
+     "versionCode": 67,
+     "url": "packages/0x000000DA-3.6.2-zh16.vbf",
+     "size": 4014159,
+     "sha256": "4043f8b519a1c58c13cf0714466489b98952a990333fc5ac1dd78ce4ac85a39d",
+     "ihu": [
+      "3.2"
+     ]
+    },
     {
      "version": "3.6.2-zh15",
      "versionCode": 66,
