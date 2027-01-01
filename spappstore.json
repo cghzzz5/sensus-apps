@@ -6,17 +6,27 @@
   {
    "id": "0x000000DA",
    "name": "Android Auto+",
-   "version": "3.6.2-zh17",
-   "versionCode": 68,
-   "summary": "Android Auto+ 汉化版 zh17：修仪表公里数字 ld.ld 异常（shown_value 改 %d、fmt_v 补 l/ll 长度修饰）、配合 CarLife 画面分流一期（CLUSTER 地图流三卡叠加核对样图、新增仪表叠加开关默认开） 字母ZZ 商店内安装勿U盘 IHU3.2",
+   "version": "3.6.2-zh18",
+   "versionCode": 69,
+   "summary": "Android Auto+ 汉化版 zh18：主屏媒体合成二期（新开关主屏媒体默认关，导航+投屏全屏有曲目时主屏显大封面歌名歌手专辑进度与切歌、导航摘要，手机画面收起但保持投屏、仪表三卡分流不变；无媒体/导航结束/断连/关开关/切回地图自动恢复） 字母ZZ 商店内安装勿U盘 IHU3.2",
    "author": "cghzzz5",
-   "url": "packages/0x000000DA-3.6.2-zh17.vbf",
-   "size": 4014278,
-   "sha256": "5d123ce8145a11101f927cd9a196bb97df7d350a8113565320a74c450d1bd0df",
+   "url": "packages/0x000000DA-3.6.2-zh18.vbf",
+   "size": 4018134,
+   "sha256": "db4a2af4ed0465be2c31475a2c56332ce21d8f7a606c41ec72e033a676d6875d",
    "ihu": [
     "3.2"
    ],
    "versions": [
+    {
+     "version": "3.6.2-zh17",
+     "versionCode": 68,
+     "url": "packages/0x000000DA-3.6.2-zh17.vbf",
+     "size": 4014278,
+     "sha256": "5d123ce8145a11101f927cd9a196bb97df7d350a8113565320a74c450d1bd0df",
+     "ihu": [
+      "3.2"
+     ]
+    },
     {
      "version": "3.6.2-zh16",
      "versionCode": 67,
