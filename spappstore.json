@@ -141,18 +141,28 @@
     {
       "id": "0x000000E6",
       "name": "LXMusic车机版",
-      "version": "0.4.17",
-      "versionCode": 30,
+      "version": "0.4.18",
+      "versionCode": 31,
       "summary": "LXMusic车机版 落雪音乐",
       "author": "cghzzz5",
-      "url": "packages/0x000000E6-0.4.17.zip",
-      "size": 2913111,
-      "sha256": "307558addae619f8f1441a42099607670904554d2663fb1eef95fc84686317f1",
+      "url": "packages/0x000000E6-0.4.18.zip",
+      "size": 2915611,
+      "sha256": "5cb3e4f8de51c190df4c7fdba70f0485d6b3fda014ee5b462d32383f046c3fa9",
       "ihu": [
         "3.2"
       ],
       "icon": "images/0x000000E6.png",
       "versions": [
+        {
+          "version": "0.4.17",
+          "versionCode": 30,
+          "url": "packages/0x000000E6-0.4.17.zip",
+          "size": 2913111,
+          "sha256": "307558addae619f8f1441a42099607670904554d2663fb1eef95fc84686317f1",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.16",
           "versionCode": 29,
@@ -259,16 +269,6 @@
           "url": "packages/0x000000E6-0.4.6.vbf",
           "size": 3778296,
           "sha256": "825e064921823e8acdd987a2ecdd04f3bf56b7d7a3165dd0898629b6d36e8f93",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.5",
-          "versionCode": 18,
-          "url": "packages/0x000000E6-0.4.5.vbf",
-          "size": 4345326,
-          "sha256": "c748a5368add86914a88c9ea2774c6fd039182b3f1cf64e3e28e086961241f03",
           "ihu": [
             "3.2"
           ]
